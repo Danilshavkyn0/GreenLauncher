@@ -1,0 +1,2 @@
+# GreenLauncher
+Launcher for eaglercraft
